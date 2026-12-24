@@ -2,9 +2,9 @@
 class Jitbox < Formula
   desc "Ephemeral just-in-time GitHub Actions runners in Docker on your Mac"
   homepage "https://github.com/danielcaceresinvest/jitbox"
-  url "https://github.com/danielcaceresinvest/jitbox/releases/download/v0.1.0/jitbox-0.1.0.tar.gz"
-  sha256 "84f7a8bc6511d26afca40a8e6089c217d7332aec5399d9225a65943b1c227974"
-  license "MIT"
+  url "https://github.com/danielcaceresinvest/jitbox/releases/download/v0.1.1/jitbox-0.1.1.tar.gz"
+  sha256 "16ef7cbaa4cef7eb8d70980ec960837cdf1dfafcca9d2ef59425bbae2e66ea00"
+  license :cannot_represent # MIT-NC, see LICENSE
 
   depends_on "gh"
 
